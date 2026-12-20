@@ -1,0 +1,121 @@
+/**
+ * Comprehensive Mock Dataset for Employee Attendance Management System (EAMS)
+ */
+
+export const MOCK_USERS = [
+  {
+    id: 1,
+    email: 'employee@company.com',
+    fullNameEn: 'Alex Morgan',
+    role: 'Employee',
+    department: 'Software Engineering',
+    position: 'Frontend Developer',
+    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150',
+    shift: 'Standard Day (09:00 - 17:00)',
+    employeeId: 'EMP-1001',
+  },
+  {
+    id: 2,
+    email: 'manager@company.com',
+    fullNameEn: 'Sarah Jenkins',
+    role: 'Manager',
+    department: 'Software Engineering',
+    position: 'Engineering Manager',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150',
+    shift: 'Standard Day (09:00 - 17:00)',
+    employeeId: 'EMP-1002',
+  },
+  {
+    id: 3,
+    email: 'admin@company.com',
+    fullNameEn: 'David Chen',
+    role: 'Administrator',
+    department: 'Human Resources & IT',
+    position: 'System Administrator',
+    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150',
+    shift: 'Flexible Day (08:00 - 16:00)',
+    employeeId: 'EMP-1003',
+  },
+];
+
+export const MOCK_DEPARTMENTS = [
+  { id: 1, name: 'Software Engineering', code: 'ENG', employeeCount: 18, manager: 'Sarah Jenkins' },
+  { id: 2, name: 'Human Resources', code: 'HR', employeeCount: 6, manager: 'David Chen' },
+  { id: 3, name: 'Operations & Logistics', code: 'OPS', employeeCount: 12, manager: 'Marcus Vance' },
+  { id: 4, name: 'Quality Assurance', code: 'QA', employeeCount: 8, manager: 'Elena Rostova' },
+];
+
+export const MOCK_SHIFTS = [
+  { id: 1, name: 'Morning Standard', startTime: '09:00', endTime: '17:00', gracePeriodMinutes: 15, isFlexible: false },
+  { id: 2, name: 'Early Bird', startTime: '08:00', endTime: '16:00', gracePeriodMinutes: 15, isFlexible: false },
+  { id: 3, name: 'Evening Shift', startTime: '16:00', endTime: '00:00', gracePeriodMinutes: 10, isFlexible: false },
+  { id: 4, name: 'Flexible Core Hours', startTime: '10:00', endTime: '18:00', gracePeriodMinutes: 30, isFlexible: true },
+];
+
+export const MOCK_ATTENDANCE_RECORDS = [
+  {
+    id: 101,
+    employeeId: 'EMP-1001',
+    employeeName: 'Alex Morgan',
+    department: 'Software Engineering',
+    date: '2026-07-27',
+    checkInTime: '08:52 AM',
+    checkOutTime: '05:08 PM',
+    workHours: '8.2 hrs',
+    status: 'On Time',
+    location: 'Main HQ - Gate 1',
+    device: 'Biometric Scanner A1',
+  },
+  {
+    id: 102,
+    employeeId: 'EMP-1002',
+    employeeName: 'Sarah Jenkins',
+    department: 'Software Engineering',
+    date: '2026-07-27',
+    checkInTime: '08:45 AM',
+    checkOutTime: '05:30 PM',
+    workHours: '8.75 hrs',
+    status: 'On Time',
+    location: 'Main HQ - Gate 1',
+    device: 'Face ID Terminal B',
+  },
+  {
+    id: 103,
+    employeeId: 'EMP-1003',
+    employeeName: 'David Chen',
+    department: 'Human Resources & IT',
+    date: '2026-07-27',
+    checkInTime: '09:22 AM',
+    checkOutTime: '05:15 PM',
+    workHours: '7.8 hrs',
+    status: 'Late',
+    location: 'Main HQ - Gate 2',
+    device: 'Biometric Scanner A2',
+  },
+  {
+    id: 104,
+    employeeId: 'EMP-1004',
+    employeeName: 'Michael Brown',
+    department: 'Operations & Logistics',
+    date: '2026-07-27',
+    checkInTime: '08:30 AM',
+    checkOutTime: '06:30 PM',
+    workHours: '10.0 hrs',
+    status: 'Overtime',
+    location: 'Logistics Hub',
+    device: 'RFID Reader L1',
+  },
+  {
+    id: 105,
+    employeeId: 'EMP-1005',
+    employeeName: 'Emily Watson',
+    department: 'Quality Assurance',
+    date: '2026-07-27',
+    checkInTime: null,
+    checkOutTime: null,
+    workHours: '0 hrs',
+    status: 'On Leave',
+    location: 'N/A',
+    device: 'Web Portal',
+  },
+];
